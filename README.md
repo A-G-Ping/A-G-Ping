@@ -6,7 +6,7 @@
 
 [**🛠️ Core Technical Competencies & Tools**](#️-core-technical-competencies--tools) • [**⚒️ Skills & Competencies**](#️-skills--competencies) • [**⚡ Stack & Tools**](#-stack--tools) • [**🏆 Major Professional Certificates & Specializations**](#-major-professional-certificates--specializations) • [**📜 Complete Course Certifications by Domain**](#-complete-course-certifications-by-domain) • [**🎓 Education, Academic Awards & Foundational Credentials**](#-education-academic-awards--foundational-credentials)
 
-**Jump to Track:** [IBM AI Foundations for Everyone Track](#ibm-ai-foundations-for-everyone-track) · [IBM Cybersecurity Analyst Track](#ibm-cybersecurity-analyst-track) · [Microsoft Cybersecurity Analyst Track](#microsoft-cybersecurity-analyst-track) · [Google Cybersecurity Track](#google-cybersecurity-track) ·  [Google AI Track](#google-AI-track) · [Google AI Essentials Track](#google-AI-Essentials-track) · [Cisco Cybersecurity Operations Track](#cisco-cybersecurity-operations-track) · [IBM Data Analyst Track](#ibm-data-analyst-track) · [Microsoft Excel Specialization Track](#microsoft-excel-specialization-track) · [Google IT Support Track](#google-it-support-track) · [IBM IT Support Track](#ibm-it-support-track) · [Microsoft 365 Fundamentals Track](#microsoft-365-fundamentals-track) · [Healthcare IT Support Track](#healthcare-it-support-track) · [Behavioral Base Safety](#behavioral-base-safety)
+**Jump to Track:** [IBM AI Foundations for Everyone Track](#ibm-ai-foundations-for-everyone-track) · [IBM Cybersecurity Analyst Track](#ibm-cybersecurity-analyst-track) · [Microsoft Cybersecurity Analyst Track](#microsoft-cybersecurity-analyst-track) · [Google Cybersecurity Track](#google-cybersecurity-track) ·  [Google AI Track](#google-AI-track) · [Google AI Essentials Track](#google-AI-Essentials-track) · [Cisco Cybersecurity Operations Track](#cisco-cybersecurity-operations-track) · [IBM Data Analyst Track](#ibm-data-analyst-track) · [Microsoft Excel Specialization Track](#microsoft-excel-specialization-track) · [Google IT Support Track](#google-it-support-track) · [IBM IT Support Track](#ibm-it-support-track) · · [IBM Ethical Hacking with Open Source Tools](#ibm-ehtical-hacking-with-open-source-tools-support-track) ·[Microsoft 365 Fundamentals Track](#microsoft-365-fundamentals-track) · [Healthcare IT Support Track](#healthcare-it-support-track) · [Behavioral Base Safety](#behavioral-base-safety)
 
 ---
 
@@ -175,6 +175,7 @@ Here is a high-level summary of the multi-course **Professional Certificates** a
 
 | Credential Title | Issuing Organization | Type | Date Earned | Verification |
 | --- | --- | --- | --- | --- |
+| **IBM Ethical Hacking with Open Source Tools Professional Certificate** | IBM | Professional Certificate (6 Courses) | Nov 28, 2026 |[Verify](https://coursera.org/verify/specialization/4PGRODF83VJA) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/IBM%20Ethical%20Hacking%20with%20Open%20Source%20Tools.pdf) |
 | **Google AI Essentials Specialization** | Google | Specialization (5 Courses) | Nov 17, 2026 | [Verify Credential](https://coursera.org/verify/specialization/W0BBXRGJOEMB) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/Google%20AI%20Essentials.pdf) |
 | **Gogle AI** | Google | Specialization (8 Courses) | Nov 13, 2026 | [Verify Credential](https://coursera.org/verify/specialization/UDCCYAVJ6NFP) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/Google%20AI.pdf) |
 | **Microsoft Cybersecurity Analyst** | Microsoft | Specialization (9 Courses) | Nov 13, 2026 | [Verify Credential](https://coursera.org/verify/specialization/FXOIMPZG7P4H) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/Microsoft%20Cybersecurity%20Analyst%20Professional%20Certificate.pdf) |
@@ -192,6 +193,19 @@ Here is a high-level summary of the multi-course **Professional Certificates** a
 ---
 
 ## 📜 Complete Course Certifications by Domain
+
+### IBM Ethical Hacking with Open Source Tools Track
+
+| Course / Certification Name | Issuer | Date Earned | Credential Link |
+| --- | --- | --- | --- |
+| **IBM Ethical Hacking with Open Source Tools Professional Certificate** | IBM | Nov 28, 2026 | [Verify](https://coursera.org/verify/specialization/4PGRODF83VJA) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/IBM%20Ethical%20Hacking%20with%20Open%20Source%20Tools.pdf) |
+| Introduction to Ethical Hacking Principles | IBM | Nov 18, 2026 | [Verify](https://coursera.org/verify/PH2WOIPMC3RQ) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/Introduction%20to%20Ethical%20Hacking%20Principles.pdf) |
+| Ethical Hacking with Kali Linux | IBM | Nov 28, 2026 | [Verify](https://coursera.org/verify/Q6HCZ6TNPJV6) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/Ethical%20Hacking%20with%20Kali%20Linux.pdf) |
+| Exploitation and Penetration Testing with Metasploit | IBM | Nov 28, 2026 | [Verify](https://coursera.org/verify/80GPB8AYV54N) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/Exploitation%20and%20Penetration%20Testing%20with%20Metasploit.pdf) |
+| Network Traffic Analysis with Wireshark | IBM | Nov 28, 2026 | [Verify](https://coursera.org/verify/AOJ2R3YCNQHN) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/Network%20Traffic%20Analysis%20with%20Wireshark.pdf) |
+| Incident Response and Defense with OpenVAS | IBM | Nov 28, 2026 | [Verify](https://coursera.org/verify/6PC9T6NAOGRY) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/Incident%20Response%20and%20Defense%20with%20OpenVAS.pdf) |
+| Ethical Hacking Capstone Project - Breach Response AI | IBM | Nov 28, 2026 | [Verify](https://coursera.org/verify/KMX48V7XEWDG) · [PDF](https://github.com/A-G-Ping/A-G-Ping/blob/main/Ethical%20Hacking%20Capstone%20Project%20-%20Breach%20Response%20AI.pdf) |
+
 
 ### IBM AI Foundations for Everyone Track
 
