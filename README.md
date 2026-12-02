@@ -158,6 +158,7 @@ PWID-B0126300, PWID-B0163400, PWID-B0179000, PWID-B0197300, PWID-B0216100, PWID-
 
 ### 🏥 Healthcare IT & Clinical Compliance
 
+
 ## 💼 Work Experience
 
 ### 📊 Accounting Operations Specialist
@@ -210,7 +211,6 @@ PWID-B0126300, PWID-B0163400, PWID-B0179000, PWID-B0197300, PWID-B0216100, PWID-
 * **Databases, BI & Data Tools:** SQL, DB Visualizer, Tableau, Reporting & Dashboards, Microsoft Excel, Google Sheets
 * **Enterprise & Billing Systems:** ICOMS, CSG, LegaSuite Windows Client, FTP, FileZilla, VPN, Zscaler, Backend Ticketing, User Permissions, Server Maintenance
 * **Collaboration, Training & Cross-Functional Support:** Office 365, SharePoint, Google Docs, Microsoft Teams, Zoom, New Hire Training, Mentoring, SOP & Reference Documentation, Special Projects (Corporate Accounting, Corporate Finance, Corporate Legal, Development, Training, Project Management)
-
 
 ## 🏆 Major Professional Certificates & Specializations
 
