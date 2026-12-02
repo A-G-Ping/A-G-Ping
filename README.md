@@ -158,6 +158,60 @@ PWID-B0126300, PWID-B0163400, PWID-B0179000, PWID-B0197300, PWID-B0216100, PWID-
 
 ### 🏥 Healthcare IT & Clinical Compliance
 
+## 💼 Work Experience
+
+### 📊 Accounting Operations Specialist
+* Reconciled complex financial accounts, executed month-end close procedures, and managed unclaimed funds to maintain ledger accuracy and regulatory compliance.
+* Processed high-volume payment batches, wire requests, refunds, and EFT payment reversals with strict attention to accuracy and audit readiness.
+* Built Visual Basic (VBA) macros and automated workflows to streamline repetitive financial operations and reporting tasks.
+* Collaborated with Corporate Accounting, Corporate Finance, Directors, and Project Managers on special projects, procedures, and reference documentation.
+
+### 🔍 Account Research Specialist
+* Investigated and resolved complex account discrepancies, legal name changes, data corrections, and escalated customer or internal inquiries.
+* Queried and validated account records using SQL and DB Visualizer while navigating enterprise billing platforms (ICOMS, CSG, LegaSuite Windows Client).
+* Processed refunds, payment adjustments, and account updates while maintaining clear operational procedures and internal reference guides.
+* Partnered across Finance, Legal, Operations, and Training teams to standardize account research workflows and resolve cross-functional escalations.
+
+### 📑 Collections Specialist
+* Recovered delinquent balances through structured follow-up, account research, and skip tracing using investigative tools including Accurint and PACER.
+* Identified and flagged bankruptcy filings to ensure strict compliance with legal and regulatory collection rules.
+* Handled sensitive account updates and escalated calls while documenting clear procedures and reference materials.
+* Partnered with Corporate Legal and internal stakeholders to align recovery workflows with compliance standards.
+
+### 🛡️ Loss Prevention Specialist
+* Identified and mitigated revenue and asset loss by auditing accounts, tracking unreturned equipment, and applying recovery charges where applicable.
+* Used Accurint, PACER, SQL, and DB Visualizer to research accounts, verify details, and support risk and bankruptcy investigations.
+* Developed Tableau reports and automated scripts/macros to monitor loss trends and improve operational visibility.
+* Coordinated with Finance, Legal, Directors, and Project Managers on loss prevention initiatives, special projects, and procedural updates.
+
+### 💻 IT Specialist
+* Handled backend ticketing queues, resolved technical escalations, provisioned user permissions, and supported VPN, Zscaler, FTP, and FileZilla workflows.
+* Supported routine server maintenance and enterprise systems (ICOMS, CSG, LegaSuite Windows Client) alongside Office 365, SharePoint, Google Sheets, Google Docs, Teams, and Zoom.
+* Created Visual Basic (VBA) macros, automations, and Tableau reports to reduce manual effort and improve reporting accuracy.
+* Delivered new hire training, mentored team members, and partnered with Development, Training, Corporate Accounting, Corporate Finance, and Corporate Legal on special projects and procedural documentation (including ATCLORs).
+
+### 🧰 Operational & Enterprise Skills Summary
+* **Financial & Risk Operations:** Month-End Close | Account Reconciliation | Payment Batches & EFT Reversals | Wire Requests & Refunds | Unclaimed Funds | Skip Tracing (Accurint, PACER) | Bankruptcy Compliance | Unreturned Equipment Recovery | Escalation Handling
+* **Systems, Automation & Analytics:** Visual Basic (VBA) & Macros | SQL | DB Visualizer | Tableau | ICOMS | CSG | LegaSuite Windows Client | FTP / FileZilla | VPN & Zscaler | Backend Ticketing & Permissions | Server Maintenance
+* **Enablement & Collaboration:** New Hire Training & Mentoring | SOPs & Reference Guides | Office 365 | SharePoint | Google Workspace | Teams & Zoom | Cross-Functional & Special Project Support (Accounting, Finance, Legal, Dev, Training)
+
+### 💼 Financial, Risk & Enterprise Operations
+* Accounting & Payment Operations: Month-End Close, Account Reconciliation, Payment Batches, EFT Payment Reversals, Wire Requests, Refunds, Unclaimed Funds, Equipment Recovery Billing, Escalated Calls, Account & Name Corrections, ATCLORs
+* Collections, Risk & Legal Compliance: Skip Tracing, Accurint, PACER, Bankruptcy Compliance, Loss Prevention, Account Auditing, Regulatory & Legal Alignment
+* Automation & Scripting: Visual Basic (VBA), Macro Development, Workflow Automation, Process Optimization
+* Databases, BI & Data Tools: SQL, DB Visualizer, Tableau, Reporting & Dashboards, Microsoft Excel, Google Sheets
+* Enterprise & Billing Systems: ICOMS, CSG, LegaSuite Windows Client, FTP, FileZilla, VPN, Zscaler, Backend Ticketing, User Permissions, Server Maintenance
+* Collaboration, Training & Cross-Functional Support: Office 365, SharePoint, Google Docs, Microsoft Teams, Zoom, New Hire Training, Mentoring, SOP & Reference Documentation, Special Projects (Corporate Accounting, Corporate Finance, Corporate Legal, Development, Training, Project Management)
+
+### 💼 Financial Operations, Compliance & Enterprise Systems
+* **Accounting & Payment Operations:** Month-End Close, Account Reconciliation, Payment Batches, EFT Payment Reversals, Wire Requests, Refunds, Unclaimed Funds, Equipment Recovery Billing, Escalated Calls, Account & Name Corrections, ATCLORs
+* **Collections, Risk & Legal Compliance:** Skip Tracing, Accurint, PACER, Bankruptcy Compliance, Loss Prevention, Account Auditing, Regulatory & Legal Alignment
+* **Automation & Scripting:** Visual Basic (VBA), Macro Development, Workflow Automation, Process Optimization
+* **Databases, BI & Data Tools:** SQL, DB Visualizer, Tableau, Reporting & Dashboards, Microsoft Excel, Google Sheets
+* **Enterprise & Billing Systems:** ICOMS, CSG, LegaSuite Windows Client, FTP, FileZilla, VPN, Zscaler, Backend Ticketing, User Permissions, Server Maintenance
+* **Collaboration, Training & Cross-Functional Support:** Office 365, SharePoint, Google Docs, Microsoft Teams, Zoom, New Hire Training, Mentoring, SOP & Reference Documentation, Special Projects (Corporate Accounting, Corporate Finance, Corporate Legal, Development, Training, Project Management)
+
+
 ## 🏆 Major Professional Certificates & Specializations
 
 Here is a high-level summary of the multi-course **Professional Certificates** and **Specializations** I have completed:
